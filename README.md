@@ -184,7 +184,7 @@ Contributing to open-source projects, exploring codebases, and learning how prod
 | ROLE / PROGRAM | FOCUS |
 |---|---|
 | **AI/ML Intern — FlyRank** | Worked on webpage data processing, feature engineering, machine learning models, evaluation, and structured tool-calling workflows. |
-| **Intern — BHCL** | Internship experience in a computer science / AI-related role. |
+| **Intern — BHEL** | Internship experience in a computer science / AI-related role. |
 | **Google Gemini Student Ambassador** | Exploring and sharing Google's Gemini ecosystem and AI tools with the student community. |
 | **GirlScript Summer of Code** | Open-source contribution, collaborative development, and working with community-led projects. |
 | **DeepChem** | Open-source contributions through pull requests. |
